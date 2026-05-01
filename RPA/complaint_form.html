@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>शिकायत पंजीकरण</title>
+</head>
+<body>
+<h2>शिकायत का पंजीकरण</h2>
+
+<form>
+  <label>शिकायत के आधार पर: </label>
+  <input type="radio" name="area_type" value="शहरी">शहरी
+  <input type="radio" name="area_type" value="ग्रामीण">ग्रामीण
+  <br><br>
+
+  विभाग:
+  <select name="department">
+    <option value="">चयन करें</option>
+    <option value="जल विभाग">जल विभाग</option>
+    <option value="स्वच्छता">स्वच्छता</option>
+    <option value="बिजली">बिजली</option>
+  </select>
+  <br><br>
+
+  शिकायत की श्रेणी:
+  <select name="complaint_category">
+    <option value="">चयन करें</option>
+    <option value="कचरा">कचरा</option>
+    <option value="गड्ढा">गड्ढा</option>
+    <option value="स्ट्रीट लाइट">स्ट्रीट लाइट</option>
+  </select>
+  <br><br>
+
+  मोबाइल नंबर: <input type="text" name="mobile"><br><br>
+  नाम: <input type="text" name="name"><br><br>
+  विवरण: <textarea name="description"></textarea><br><br>
+
+  स्कैन कॉपी अपलोड: <input type="file" name="file_upload"><br><br>
+
+  <input type="submit" value="जन शिकायत को दर्ज करे">
+</form>
+
+</body>
+</html>
